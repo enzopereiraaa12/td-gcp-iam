@@ -1,3 +1,2 @@
 # TD GCP & IAM
-
-UPJV / EiJV — Enzo Pereira, en binôme avec Gaultier Morel.
+EIJV Enzo Pereira, en binôme avec Gaultier Morel.
